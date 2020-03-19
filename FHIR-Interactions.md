@@ -3,11 +3,11 @@
 - get appointments for today
 
 Request
-<code>
+<pre>
 GET http://demo.oridashi.com.au:8304/Appointment?_include=Appointment:actor&date=2020-03-19
-</code>
+</pre>
 Response
-<code>
+<pre>
 {
     "resourceType": "Bundle",
     "id": "f95bd409-a7b0-4c70-ac5e-a773532617c0",
@@ -16,7 +16,7 @@ Response
         "lastUpdated": "2020-03-19T01:58:58.5919781+00:00"
     },
     "type": "searchset",
-    "total": 20,
+    "total": 2,
     "link": [
         {
             "relation": "self",
@@ -498,7 +498,7 @@ Response
         }
    ]
 }
-</code>
+</pre>
 
 
 # Arrive an appointment
