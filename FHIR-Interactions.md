@@ -1,3 +1,4 @@
+[[ List appointments ]]
 
 # List appointments for today
 - get appointments for today
