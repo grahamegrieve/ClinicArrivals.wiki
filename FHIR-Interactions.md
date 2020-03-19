@@ -1,4 +1,4 @@
 [[ List appointments ]]
 
-Not needed
-[[ Arrive an appointment  ]]
+
+[[ Arrive an appointment  ]] - Not needed
