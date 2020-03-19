@@ -1,4 +1,5 @@
 [[ List appointments ]]
+[[ Arrive an appointment ]]
 
 # List appointments for today
 - get appointments for today
