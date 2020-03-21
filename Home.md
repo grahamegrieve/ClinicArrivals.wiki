@@ -11,14 +11,19 @@ Waiting room cross-contaimination management
 
 * Show today's appointments booked in app
   * GG: what is this? 
+  * See who is comming in soon
+  * Place to see unregcognised SMS
 
-* When reception wants the patient to come inside 'arrive' the patient normally in PMS
-  *  Can arrive the automatically. This BP practice has no workflow for starting the appointment - the dr does it
+* When patient arrives outside they repy SMS 'arrived'
+  * app receives the SMS from patient
+  * app updates appointment to 'arrived' state
+  * patient appears as in the waiting room
 
-* SMS the patient to come inside when arrived
-* Show today's appointments booked and arrived in app
-* Patient directed to doctor
-* Appointment is fulfilled normally
-* Appointment not longer appears in app
+* When reception or doctor wants the patient to come inside they start the visit
+  * app detects the arrived to in visit transition
+  * app SMS messages the patient to come inside
+  * proceed with visit 
+
+* App will not display appoimtment once visit commences 
 
 [[FHIR Interactions]]
